@@ -1,9 +1,9 @@
 # ROS-Free EUDM Behavioral Planner — 5-Layer DCP-Tree (C++17 + Python + MATLAB, 6 Scenes)
 
-[![Full 3-Lang Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%203--Lang%20Source%20%2439%20Early--Bird-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/eudm-behavior-planner-3lang)
+[![Full 3-Lang Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%203--Lang%20Source%20%2439%20Launch-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/eudm-behavior-planner-3lang)
 [![Free ROS 2 Debug Skill](https://img.shields.io/badge/Free%20%240%2B-ROS%202%20Autonomy%20Debug%20Skill-22C55E?style=for-the-badge)](https://gumroadalbert.gumroad.com/l/autonomy-debug)
 
-> **Showcase & Benchmark Repository:** This public repository provides the live multi-scene demonstration media, 6-scenario closed-loop benchmarks, and complete technical manual (including 19+3 legacy EUDM bug fixes). Full **zero-dependency C++17 STL + Pure-NumPy Python + 0-Toolbox MATLAB** source code is available on [Gumroad ($39 Early-Bird, regularly $59)](https://gumroadalbert.gumroad.com/l/eudm-behavior-planner-3lang).
+> **Showcase & Benchmark Repository:** This public repository provides the live multi-scene demonstration media, 6-scenario closed-loop benchmarks, and complete technical manual (including 19+3 legacy EUDM bug fixes). Full **zero-dependency C++17 STL + Pure-NumPy Python + 0-Toolbox MATLAB** source code is available on [Gumroad (Launch price: $39)](https://gumroadalbert.gumroad.com/l/eudm-behavior-planner-3lang).
 
 ![ROS-Free EUDM 6-Scene Live Demo](docs/media/eudm_demo.gif)
 
@@ -41,7 +41,7 @@ This clean-room **5-Layer Domain-Specific Closed-Loop Policy Tree (DCP-Tree)** i
 
 ## Get the Complete 3-Language Source Package
 
-👉 **[Download ROS-Free EUDM C++17 + Python + MATLAB Source ZIP ($39 Early-Bird)](https://gumroadalbert.gumroad.com/l/eudm-behavior-planner-3lang)**
+👉 **[Download ROS-Free EUDM C++17 + Python + MATLAB Source ZIP (Launch price: $39)](https://gumroadalbert.gumroad.com/l/eudm-behavior-planner-3lang)**
 
 ---
 
