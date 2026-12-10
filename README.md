@@ -9,7 +9,7 @@
 
 ---
 
-> 🇨🇳 **国内用户便捷获取（B站小店 · 微信/支付宝）**：欢迎前往 **[B站小店](https://b23.tv/ffNI0de)** 获取对应中文版源码包与实机资料。
+> 🇨🇳 **国内用户便捷获取（B站实机演示 & 小店微信/支付宝）**：观看 **[B站 1080p 实机演示视频](https://www.bilibili.com/video/BV177CJzyEVZ/)**，或直接前往 **[B站小店](https://b23.tv/ffNI0de)** 获取对应中文版源码包与实机资料。
 
 ## Escaping ROS 1 Melodic Dependency Hell for HKUST EPSILON / EUDM
 
@@ -61,4 +61,4 @@ This clean-room **5-Layer Domain-Specific Closed-Loop Policy Tree (DCP-Tree)** i
 | **Anti-Carsickness Lattice Pro** | 3-tier 0-toolbox MATLAB multi-lane Lattice, `-61.6%` mean motion sickness at 70 km/h | [GitHub Showcase](https://github.com/VictorLiu0725/anti-carsickness-lattice-planner) · [Source ($34)](https://gumroadalbert.gumroad.com/l/anti-carsickness-lattice) |
 | **Apollo EM Planner + Eigen3 FEM** | Standalone SL+ST closed-loop + `0.29 ms` Zero-OSQP Eigen3 FEM smoother (`-89.8%` peak `\|kappa\|`) | [GitHub Showcase](https://github.com/VictorLiu0725/apollo-em-planner-eigen-fem) · [Source ($34)](https://gumroadalbert.gumroad.com/l/apollo-em-planner-fem) |
 
-> 🇨🇳 **国内用户便捷获取（B站小店 · 微信/支付宝）**：欢迎前往 **[B站小店](https://b23.tv/ffNI0de)** 获取对应中文版源码包与实机资料。
+> 🇨🇳 **国内用户便捷获取（B站实机演示 & 小店微信/支付宝）**：观看 **[B站 1080p 实机演示视频](https://www.bilibili.com/video/BV177CJzyEVZ/)**，或直接前往 **[B站小店](https://b23.tv/ffNI0de)** 获取对应中文版源码包与实机资料。
