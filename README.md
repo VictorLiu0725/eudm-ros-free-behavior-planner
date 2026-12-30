@@ -3,7 +3,7 @@
 [![C++17 4T](https://img.shields.io/badge/C%2B%2B17%204T-0.53--1.88%20ms%2Fstep-00599C?style=for-the-badge&logo=cplusplus)](#verified-benchmarks)
 [![Bit-Exact Parity](https://img.shields.io/badge/3--Lang%20Parity-0.000000%20m%20Drift-10b981?style=for-the-badge)](#verified-benchmarks)
 [![Strict No-Shield](https://img.shields.io/badge/Strict%20No--Shield-36%2F36%20Zero%20Collisions-22c55e?style=for-the-badge)](#verified-benchmarks)
-[![Source ZIP on Gumroad](https://img.shields.io/badge/Source%20ZIP-%2439%20on%20Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/eudm-behavior-planner-3lang)
+[![Source ZIP on Gumroad](https://img.shields.io/badge/Source%20ZIP-%2439%20on%20Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gum.co/u/c6kdcenh)
 
 > **Architecture, Benchmark & Pre-Purchase Evaluation Repository:** Zero-ROS engineering implementation of **both pillars of HKUST's ICRA 2020 EUDM** — Single-Switch 5-Layer **DCP-Tree** and Multi-Corridor **Conditional Focused Branching (CFB)** over up to 8 joint intent worlds — with **`0.000000 m` cross-language trajectory parity (6,038 frames, 2,578 multi-world frames)** across **Pure C++17 STL**, **Python Pure-NumPy**, and **Base MATLAB (0 paid toolboxes)**.
 
@@ -21,7 +21,7 @@
 | **Runtime Environment** | Zero ROS 1, zero OOQP/Protobuf/OpenCV, zero third-party C++ libraries, zero paid MATLAB toolboxes ([exact requirements](#runtime-environment)) |
 | **Delivery Package** | `Bayesian_EUDM_v2_0_CFB_MultiWorld_3Lang_6Scenes_EN.zip` — C++17 + Python + MATLAB full buildable source, CTest, `--strict-planner` / `--no-cfb` / `--obs-noise` ablation suite ([file layout](#whats-included)) |
 | **License Scope** | Commercial Single-Seat License for individual R&D, internal prototyping, and benchmarking ([full terms](#license-scope)) |
-| **Full Source Package** | **[Get Bayesian EUDM v2.0 Source ZIP on Gumroad (`$39` one-time, lifetime access)](https://gumroadalbert.gumroad.com/l/eudm-behavior-planner-3lang)** |
+| **Full Source Package** | **[Get Bayesian EUDM v2.0 Source ZIP on Gumroad (`$39` one-time, lifetime access)](https://gum.co/u/c6kdcenh)** |
 
 ---
 
@@ -98,7 +98,7 @@ The source package is licensed under a **Commercial Single-Seat License** (one-t
 
 ### Get the Full 3-Language v2.0 Source Package
 
-**[Download Bayesian EUDM v2.0 Source ZIP on Gumroad (`$39` one-time purchase)](https://gumroadalbert.gumroad.com/l/eudm-behavior-planner-3lang)**
+**[Download Bayesian EUDM v2.0 Source ZIP on Gumroad (`$39` one-time purchase)](https://gum.co/u/c6kdcenh)**
 
 *Technical notes & behavioral planning blog series: [victorliu0725.github.io](https://victorliu0725.github.io/)*
 
